@@ -1,0 +1,82 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Navbar.Master.cs" Inherits="Guy_Project.Site1" %>
+
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <title>very cool website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        body, h1, h2, h3, h4, h5, h6 {
+            font-family: "Lato", sans-serif
+        }
+        .w3-bar, h1, button {
+            font-family: "Montserrat", sans-serif
+        }
+        .fa-anchor, .fa-coffee {
+            font-size: 200px
+        }
+        .w3-bar .w3-button[type=image] {
+            vertical-align: middle;
+        }
+        .nav-link {
+            transition: background-color 0.3s, color 0.3s;
+        }
+        .content-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .form-card {
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            padding: 24px 32px;
+            margin-top: 24px;
+        }
+        .form-card h2 {
+            border-bottom: 2px solid #f1f1f1;
+            padding-bottom: 16px;
+            margin-bottom: 24px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+        
+        <!-- Navbar -->
+        <div class="w3-top">
+            <div class="w3-bar w3-white w3-card w3-left-align w3-large">
+                <asp:ImageButton ID="ImageButton1" runat="server" CssClass="w3-bar-item w3-button w3-hover-light-grey nav-link" ImageUrl="~/Images/Icon.png" AlternateText="Home" PostBackUrl="~/Home.aspx" Height="40px" Style="object-fit: contain; padding-top: 8px; padding-bottom: 8px;" CausesValidation="false" />
+                <asp:LinkButton ID="LinkButton1" runat="server" CssClass="w3-bar-item w3-button w3-hide-small w3-padding-large w3-text-red w3-hover-red nav-link" PostBackUrl="~/Buyers.aspx" CausesValidation="false">Buyers</asp:LinkButton>
+                <asp:LinkButton ID="LinkButton2" runat="server" CssClass="w3-bar-item w3-button w3-hide-small w3-padding-large w3-text-red w3-hover-red nav-link" PostBackUrl="~/Orders.aspx" CausesValidation="false">Orders</asp:LinkButton>
+                <asp:LinkButton ID="LinkButton3" runat="server" CssClass="w3-bar-item w3-button w3-hide-small w3-padding-large w3-text-red w3-hover-red nav-link" PostBackUrl="~/Products.aspx" CausesValidation="false">Products</asp:LinkButton>
+                <asp:LinkButton ID="LinkButton4" runat="server" CssClass="w3-bar-item w3-button w3-hide-small w3-padding-large w3-text-red w3-hover-red nav-link" PostBackUrl="~/Workers.aspx" CausesValidation="false">Workers</asp:LinkButton>
+                <asp:LinkButton ID="LinkButton5" runat="server" CssClass="w3-bar-item w3-button w3-hide-small w3-padding-large w3-text-red w3-hover-red nav-link" PostBackUrl="~/Storage.aspx" CausesValidation="false">Storage</asp:LinkButton>
+            </div>
+
+            <!-- Navbar on small screens (Updated links) -->
+            <div id="navDemo" class="w3-bar-block w3-white w3-hide w3-hide-large w3-hide-medium w3-large">
+                <a href="Home.aspx" class="w3-bar-item w3-button w3-padding-large w3-text-red w3-hover-red nav-link">Home</a>
+                <a href="Buyers.aspx" class="w3-bar-item w3-button w3-padding-large w3-text-red w3-hover-red nav-link">Buyers</a>
+                <a href="Orders.aspx" class="w3-bar-item w3-button w3-padding-large w3-text-red w3-hover-red nav-link">Orders</a>
+                <a href="Products.aspx" class="w3-bar-item w3-button w3-padding-large w3-text-red w3-hover-red nav-link">Products</a>
+                <a href="Workers.aspx" class="w3-bar-item w3-button w3-padding-large w3-text-red w3-hover-red nav-link">Workers</a>
+                <a href="Storage.aspx" class="w3-bar-item w3-button w3-padding-large w3-text-red w3-hover-red nav-link">Storage</a>
+            </div>
+        </div>
+        
+        <div style="padding-top: 60px; background-color: #f1f1f1; min-height: 100vh;"> 
+            <asp:ContentPlaceHolder ID="MainContent" runat="server">
+                
+            </asp:ContentPlaceHolder>
+        </div>
+
+    </form>
+</body>
+</html>
